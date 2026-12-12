@@ -85,7 +85,7 @@ mvn versions:display-dependency-updates -->
 		<dependency>
 			<groupId>org.jsoup</groupId>
 			<artifactId>jsoup</artifactId>
-			<version>1.13.1</version>
+			<version>1.24.1</version>
 		</dependency>
 		<!-- https://mvnrepository.com/artifact/com.javadocmd/simplelatlng -->
 		<dependency>
